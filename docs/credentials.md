@@ -15,7 +15,7 @@ Este índice organiza os documentos históricos do acervo. A identificação der
 | Specialized Models: Time Series — IBM | [Documento](../Diplomas_Cursos/01-Cousera/IBM%20-%20Specialized%20Models%20Time%20Series%20-%20Coursera%20-%20HWNJ6BG5TG6G.pdf) |
 | Pricing Strategy — University of Virginia / BCG | [Documento](../Diplomas_Cursos/01-Cousera/University%20of%20Virginia%20%26%20BCG%20-%20Pricing%20Strategy%20Specialization%20-%20Coursera%20-%20M8ZC3NWR4VGU.pdf) |
 | Financial Markets — Yale University | [Documento](../Diplomas_Cursos/01-Cousera/Yale%20University%20-%20Financial%20Markets%20-%20Coursera%20-%20QVYCTSQP4L7D.pdf) |
-| Process Mining — Eindhoven University of Technology | [Documento](../Diplomas_Cursos/01-Cousera/Eindhoven%20University%20of%20Technology%20(TUe)%20-%20Process%20Mining%20-%20Coursera%20-%20H8TWM36AXMVS.pdf) |
+| Process Mining — Eindhoven University of Technology | [Documento](../Diplomas_Cursos/01-Cousera/Eindhoven%20University%20of%20Technology%20%28TUe%29%20-%20Process%20Mining%20-%20Coursera%20-%20H8TWM36AXMVS.pdf) |
 | Machine Learning Engineer — XPE/IGTI | [Documento](../Diplomas_Cursos/08-XPE_IGTI/XPE_IGTI%20-%20Bootcamp%20-%20Machine%20Learning%20Engineer%20Computing.jpeg) |
 | Data Engineer Cloud Computing — XPE/IGTI | [Documento](../Diplomas_Cursos/08-XPE_IGTI/XPE_IGTI%20-%20Bootcamp%20-%20Data%20Engineer%20Cloud%20Computing.pdf) |
 | Architect Cloud Computing — XPE/IGTI | [Documento](../Diplomas_Cursos/08-XPE_IGTI/XPE_IGTI%20-%20Bootcamp%20-%20Architect%20Cloud%20Computing.pdf) |
@@ -38,7 +38,7 @@ Os documentos de graduação e pós-graduação são preservados; não são dest
 - [Alberta university - Reinforcement Learning Specialization - Coursera - 4QWDWHPJ92U9](../Diplomas_Cursos/01-Cousera/Alberta%20university%20-%20Reinforcement%20Learning%20Specialization%20-%20Coursera%20-%204QWDWHPJ92U9.pdf)
 - [Columbia University - Decision Making and Reinforcement Learning - Coursera - A8MXX3AF9VSW](../Diplomas_Cursos/01-Cousera/Columbia%20University%20-%20Decision%20Making%20and%20Reinforcement%20Learning%20-%20Coursera%20-%20A8MXX3AF9VSW.pdf)
 - [DeepLearning.AI - Generative AI for Everyone - Coursera 4ZLQEHRMFGXE](../Diplomas_Cursos/01-Cousera/DeepLearning.AI%20-%20Generative%20AI%20for%20Everyone%20-%20Coursera%204ZLQEHRMFGXE.pdf)
-- [Eindhoven University of Technology (TUe) - Process Mining - Coursera - H8TWM36AXMVS](../Diplomas_Cursos/01-Cousera/Eindhoven%20University%20of%20Technology%20(TUe)%20-%20Process%20Mining%20-%20Coursera%20-%20H8TWM36AXMVS.pdf)
+- [Eindhoven University of Technology (TUe) - Process Mining - Coursera - H8TWM36AXMVS](../Diplomas_Cursos/01-Cousera/Eindhoven%20University%20of%20Technology%20%28TUe%29%20-%20Process%20Mining%20-%20Coursera%20-%20H8TWM36AXMVS.pdf)
 - [FIA - Gestão de Sucesso do Cliente - Coursera - 4Y59YM4RFWNZ](../Diplomas_Cursos/01-Cousera/FIA%20-%20Gest%C3%A3o%20de%20Sucesso%20do%20Cliente%20-%20Coursera%20-%204Y59YM4RFWNZ.pdf)
 - [FIA - Gestão de Sucesso do Cliente - Coursera - J3PSE4R4V552](../Diplomas_Cursos/01-Cousera/FIA%20-%20Gest%C3%A3o%20de%20Sucesso%20do%20Cliente%20-%20Coursera%20-%20J3PSE4R4V552.pdf)
 - [FIA - Gestão de Sucesso do Cliente - Coursera - NMT2PMKMBFEW](../Diplomas_Cursos/01-Cousera/FIA%20-%20Gest%C3%A3o%20de%20Sucesso%20do%20Cliente%20-%20Coursera%20-%20NMT2PMKMBFEW.pdf)
@@ -234,7 +234,7 @@ Os documentos de graduação e pós-graduação são preservados; não são dest
 ### EIA (3 arquivos)
 
 - [EIA - BigData Datalakes Arquitetura lambda](../Diplomas_Cursos/11-EIA/EIA%20-%20BigData_Datalakes_Arquitetura_lambda.jpg)
-- [EIA - Blockchain e Bitcoin para Leigos Simples e Fácil (3 horas-aula)-certificate](../Diplomas_Cursos/11-EIA/EIA%20-%20Blockchain%20e%20Bitcoin%20para%20Leigos_%20Simples%20e%20F%C3%A1cil%20(3%20horas-aula)-certificate.pdf)
+- [EIA - Blockchain e Bitcoin para Leigos Simples e Fácil (3 horas-aula)-certificate](../Diplomas_Cursos/11-EIA/EIA%20-%20Blockchain%20e%20Bitcoin%20para%20Leigos_%20Simples%20e%20F%C3%A1cil%20%283%20horas-aula%29-certificate.pdf)
 - [EIA - UC-15e028f9-8130-42e9-9145-f598e9c46101](../Diplomas_Cursos/11-EIA/EIA%20-%20UC-15e028f9-8130-42e9-9145-f598e9c46101.pdf)
 
 ### Data Science Academy (1 arquivos)
