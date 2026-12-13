@@ -3,37 +3,20 @@
   "@type": "Person",
   "name": "Renato Cruz",
   "alternateName": "Renato Menendes",
-  "description": "Decision Integrity Architect specializing in auditable AI systems, operational governance, and evidence-based decision architectures for regulated environments.",
-  "url": "https://github.com/renatomenendes",
-  "image": "https://avatars.githubusercontent.com/renatomenendes",
-  "jobTitle": "Decision Integrity Architect",
-  "knowsAbout": [
-    "Decision Integrity Architecture",
-    "Auditable AI Systems",
-    "Operational Governance",
-    "Semantic Automation",
-    "Evidence-Based Decision Systems",
-    "Data Strategy",
-    "Customer Experience Analytics",
-    "Regulatory Compliance"
-  ],
-  "hasOccupation": {
-    "@type": "Occupation",
-    "name": "Decision Integrity Architect",
-    "description": "Cross-functional role integrating data engineering, AI, audit, and governance into auditable decision systems",
-    "occupationLocation": {
-      "@type": "City",
-      "name": "Rio de Janeiro"
-    }
-  },
+  "url": "https://renatomenendes.github.io/",
+  "jobTitle": "Data Scientist",
+  "description": "Ciência de dados, machine learning engineering, data engineering, estratégia empresarial e arquitetura de integridade decisória.",
   "sameAs": [
-    "https://www.linkedin.com/in/renatocmcruz/",
     "https://github.com/renatomenendes",
-    "https://www.linkedin.com/in/renatocmcruz/"
+    "https://www.linkedin.com/in/rcm-c/"
   ],
-  "subjectOf": {
-    "@type": "WebSite",
-    "name": "Decision Integrity Architecture Reference",
-    "url": "https://github.com/renatomenendes"
-  }
+  "knowsAbout": [
+    "Data Science",
+    "Machine Learning",
+    "Data Engineering",
+    "Pricing",
+    "Decision Integrity Architecture",
+    "Data Governance",
+    "Customer Analytics"
+  ]
 }

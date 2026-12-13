@@ -1,2 +1,5 @@
 generate_html.py
 linkedin.py
+.DS_Store
+._*
+__MACOSX/
