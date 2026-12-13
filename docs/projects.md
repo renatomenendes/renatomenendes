@@ -2,31 +2,38 @@
 
 [Perfil](../README.md) · [Formação](credentials.md) · [Trajetória](career.md)
 
-Os projetos são apresentados segundo o que sua documentação descreve. A presença no GitHub não equivale a implantação em produção, autoria integral ou validação independente de resultados.
+Inventário público revisado em 13 de dezembro de 2026. O estado ativo ou arquivado corresponde aos metadados do GitHub nessa data, não à existência de manutenção contínua. Os indicadores estruturais são contagens por nomes de arquivos e diretórios; não comprovam cobertura, sucesso dos testes, implantação em produção ou autoria integral.
 
-## Ciência de Dados e inteligência comercial
+## Projetos e estudos em repositórios não arquivados
 
-| Projeto | Problema e abordagem | Natureza |
+| Projeto | Escopo documentado | Evidência estrutural |
 |---|---|---|
-| [Customer Retention Analytics](https://github.com/renatomenendes/customer-retention-analytics) | Retenção e movimentação de produtos em telecom; análise de 303.652 registros demonstrativos, avaliação temporal, bootstrap por cliente e análise econômica. | Estudo aplicado, dados demonstrativos |
-| [Pyramid Score](https://github.com/renatomenendes/pyramid_score) | Segmentação RFM, elasticidade, corredores de preços e predição de churn. | Projeto de pacote analítico |
-| [Análise de Sobrevivência](https://github.com/renatomenendes/AnaliseSobrevivencia) | Modelagem de tempo até churn no contexto de telecomunicações. | Estudo aplicado |
-| [DieselRLForecaster](https://github.com/renatomenendes/DieselRLForecaster) | Exploração de aprendizado por reforço em previsão de séries temporais. | Projeto exploratório; resultados não verificados |
+| [Customer Retention Analytics](https://github.com/renatomenendes/customer-retention-analytics) | Estudo aplicado de retenção em telecomunicações, dados demonstrativos; análise econômica e validação temporal. | 59 arquivos; 8 notebooks; 9 arquivos de teste; 1 workflow |
+| [pbi-profiling](https://github.com/renatomenendes/pbi-profiling) | Ferramenta de auditoria local de Power BI, modelos semânticos e lineage. | 99 arquivos; 23 arquivos de teste; 2 workflows |
+| [DieselRLForecaster](https://github.com/renatomenendes/DieselRLForecaster) | Estudo exploratório de aprendizado por reforço para previsão de séries temporais. | 1 notebook; sem suíte de testes identificada |
+| [Azure AI Language](https://github.com/renatomenendes/dio-azure-ai-language-sentiment-analysis) | Laboratório educacional de análise de sentimentos. | 5 arquivos; sem suíte de testes identificada |
 
-## Engenharia analítica e governança
+## Acervo histórico e educacional (repositórios arquivados)
 
-| Projeto | Problema e abordagem | Natureza |
+| Projeto | Escopo documentado | Evidência estrutural |
 |---|---|---|
-| [pbi-profiling](https://github.com/renatomenendes/pbi-profiling) | Auditoria local de projetos Power BI: TMDL, PBIR, DAX, Power Query, lineage e exportações estruturadas. | Ferramenta de engenharia |
-| [Framework Pinhão](https://github.com/renatomenendes/framework_pinhao) | Padronização de dados, visualização, arquitetura e documentação. | Framework metodológico |
-| [FinBrain](https://github.com/renatomenendes/FinBrain) | Protótipo educacional de sistema financeiro e aprendizado por reforço. | Experimental; não destinado a operações bancárias reais |
+| [Pyramid Score](https://github.com/renatomenendes/pyramid_score) | Pacote experimental de RFM, elasticidade, corredores de preços e churn. | 6 arquivos de teste; 1 workflow |
+| [Análise de Sobrevivência](https://github.com/renatomenendes/AnaliseSobrevivencia) | Estudo de tempo até churn em telecomunicações. | 1 notebook |
+| [Framework Pinhão](https://github.com/renatomenendes/framework_pinhao) | Framework metodológico de padronização, arquitetura e visualização. | 26 arquivos |
+| [FinBrain](https://github.com/renatomenendes/FinBrain) | Protótipo educacional de sistema financeiro com RL; não destinado a uso bancário real. | 1 arquivo de teste |
+| [Reinforcement Learning Specialization](https://github.com/renatomenendes/Reinforcement-Learning-Specialization) | Materiais e soluções de estudos da University of Alberta. | 26 notebooks |
+| [IBM Data Science](https://github.com/renatomenendes/Data-Science-IBM-Professional-Certificate) | Materiais associados à formação em Ciência de Dados. | 58 notebooks |
+| [Perceptron](https://github.com/renatomenendes/Perceptron_Excel_Tutorial) | Material didático sobre classificação binária. | 5 arquivos |
+| [Open Source DIO](https://github.com/renatomenendes/dio-lab-open-source) | Laboratório educacional de contribuição open source; não constitui autoria integral do repositório. | 1 workflow |
 
-## Estudos e laboratórios
+## Apresentação profissional
 
-- [Reinforcement Learning Specialization](https://github.com/renatomenendes/Reinforcement-Learning-Specialization) — materiais e soluções de estudos da University of Alberta.
-- [IBM Data Science](https://github.com/renatomenendes/Data-Science-IBM-Professional-Certificate) — repositório associado à formação em ciência de dados.
-- [Perceptron](https://github.com/renatomenendes/Perceptron_Excel_Tutorial) — estudo educacional em Excel, Python, R, Julia e Scala.
-- [Azure AI Language](https://github.com/renatomenendes/dio-azure-ai-language-sentiment-analysis) — laboratório de análise de sentimentos.
-- [Open Source DIO](https://github.com/renatomenendes/dio-lab-open-source) — atividade educacional de contribuição open source.
+- [Perfil GitHub](https://github.com/renatomenendes/renatomenendes): identidade profissional, formação e catálogo.
+- [Site profissional](https://renatomenendes.github.io/): apresentação pública.
 
-Projetos privados e dados corporativos não integram o portfólio público. Resultados de estudos demonstrativos não representam resultados de operações reais.
+## Critérios de interpretação
+
+- Estudos demonstrativos não representam resultados em operações reais.
+- A existência de workflows e arquivos de teste não equivale à execução ou aprovação de CI.
+- Repositórios arquivados são mantidos como evidências históricas, não como produtos atualmente mantidos.
+- Projetos privados e dados corporativos não integram o portfólio público.

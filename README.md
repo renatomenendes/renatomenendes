@@ -10,12 +10,18 @@ Meu eixo de atuação é a **Arquitetura de Integridade Decisória (Decision Int
 
 ## Explore meu trabalho
 
-| Área | Projetos em destaque |
+### Projetos prioritários
+
+| Projeto | Escopo |
 |---|---|
-| Ciência de Dados e estatística aplicada | [Customer Retention Analytics](https://github.com/renatomenendes/customer-retention-analytics) · [Análise de Sobrevivência](https://github.com/renatomenendes/AnaliseSobrevivencia) |
-| Pricing e otimização comercial | [Pyramid Score](https://github.com/renatomenendes/pyramid_score) |
-| Engenharia analítica e governança | [pbi-profiling](https://github.com/renatomenendes/pbi-profiling) · [Framework Pinhão](https://github.com/renatomenendes/framework_pinhao) |
-| Inteligência Artificial e aprendizado por reforço | [Reinforcement Learning Specialization](https://github.com/renatomenendes/Reinforcement-Learning-Specialization) · [FinBrain](https://github.com/renatomenendes/FinBrain) |
+| [Customer Retention Analytics](https://github.com/renatomenendes/customer-retention-analytics) | Estudo aplicado de retenção em telecomunicações, com dados demonstrativos e validação temporal. |
+| [pbi-profiling](https://github.com/renatomenendes/pbi-profiling) | Auditoria local de projetos Power BI, lineage e documentação de modelos semânticos. |
+
+### Acervo histórico e estudos
+
+[Pyramid Score](https://github.com/renatomenendes/pyramid_score) · [Análise de Sobrevivência](https://github.com/renatomenendes/AnaliseSobrevivencia) · [Framework Pinhão](https://github.com/renatomenendes/framework_pinhao) · [Reinforcement Learning](https://github.com/renatomenendes/Reinforcement-Learning-Specialization)
+
+Estes quatro repositórios estão arquivados e representam a evolução do meu repertório técnico.
 
 [**Portfólio completo e classificação dos projetos →**](docs/projects.md)
 
@@ -29,7 +35,7 @@ Meu eixo de atuação é a **Arquitetura de Integridade Decisória (Decision Int
 
 Credenciais e estudos selecionados: IBM Data Science e Machine Learning, University of Virginia / BCG (Pricing), Columbia University (Decision Making and Reinforcement Learning), Yale (Financial Markets), Lean Six Sigma e Databricks.
 
-[**Formação e índice de documentos →**](docs/credentials.md)
+[**Formação e credenciais →**](docs/credentials.md)
 
 ## Experiência e competências
 
